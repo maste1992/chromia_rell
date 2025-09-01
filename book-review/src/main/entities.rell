@@ -1,0 +1,23 @@
+entity book {
+    key isbn: text;
+    mutable title: text;
+    mutable author: text;
+}
+
+entity book_review {
+    index book: book;
+    reviewer_name: text;
+    review: text;
+    rating: integer;
+}
+
+struct book_review_dto {
+    book: struct<book>;
+    reviewer_name: text;
+    review: text;
+    rating: integer;
+}
+
+struct module_args {
+    admin_pubkey: byte_array;
+}

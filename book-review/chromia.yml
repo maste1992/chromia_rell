@@ -1,0 +1,20 @@
+blockchains: 
+  book_review:
+    module: main
+    moduleArgs:
+      main:
+        admin_pubkey: "0305FDD253F32C2A2D088143A64FE4E549EB30D7E011212A4302B7CDE183565BB9"
+
+compile:
+  rellVersion: 0.14.5
+
+database:
+  schema: schema_book_review
+
+test:
+  modules:
+    - test
+  moduleArgs:
+    main:
+      admin_pubkey: 
+        - "0359A8F2CE1BEF95F583169B7DF053AA227A93B2652B0A9C22975FEED638032610"
